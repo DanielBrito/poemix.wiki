@@ -2,13 +2,13 @@
 
 - The platform needs a homepage with:
   - A hero section with the logo
-  - A link to the page of **fanzines**
-  - A link to the page of **books**
+  - A link to the page of **FANZINES**
+  - A link to the page of **BOOKS**
 
-- The **fanzines** page needs:
+- The **FANZINES** page needs:
   - A list of links for each published edition
 
-- The **books** page needs:
+- The **BOOKS** page needs:
   - A list of links for each published book
   - A reference for each participation in anthologies [optional]
 
