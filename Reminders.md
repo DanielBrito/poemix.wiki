@@ -1,1 +1,3 @@
+> General improvements to perform whenever possible...
+
 - Convert logo from homepage to SVG.
