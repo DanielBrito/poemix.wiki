@@ -1,0 +1,1 @@
+- Convert logo from homepage to SVG.
